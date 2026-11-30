@@ -152,7 +152,7 @@ export default function HomePage() {
                       src={v.image}
                       alt={v.name}
                       className="object-cover transition-transform duration-1000 group-hover:scale-105" fill sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" />
-                    <div className="absolute inset-0 bg-obsidian/10 group-hover:bg-obsidian/25 transition-colors duration-500" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-obsidian/85 via-obsidian/35 to-obsidian/10 group-hover:from-obsidian/90 group-hover:via-obsidian/45 transition-colors duration-500" />
                     <div className="absolute bottom-6 left-6 right-6">
                       <p className="text-[10px] font-body uppercase tracking-luxe text-silk/80 mb-2 flex items-center gap-2">
                         <Users className="w-3 h-3 text-gold" />
@@ -215,7 +215,7 @@ export default function HomePage() {
                   <Quote className="w-8 h-8 text-gold/40 mb-4" />
                   <p className="font-body text-sm text-obsidian/70 leading-relaxed flex-1 italic">&quot;{t.quote}&quot;</p>
                   <div className="flex items-center gap-3 mt-6 pt-6 border-t border-champagne/50">
-                    <Image src={t.avatar} alt={t.name} width={44} height={44} className="w-11 h-11 rounded-full object-cover" />
+                    {t.avatar && <Image src={t.avatar} alt={t.name} width={44} height={44} className="w-11 h-11 rounded-full object-cover" />}
                     <div>
                       <p className="font-display text-lg text-obsidian">{t.name}</p>
                       <p className="text-[10px] font-body uppercase tracking-wide-luxe text-gold">{t.event}</p>

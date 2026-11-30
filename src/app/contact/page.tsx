@@ -12,7 +12,7 @@ import { heroImages, site, socialIcons } from "@/lib/data";
 export const metadata: Metadata = pageMeta({
   title: "Contact Us & Directions",
   description:
-    "Contact The Bougainvilleas event venue at 12126 Westheimer Rd, Houston, TX 77077. Call 832-914-7844 or email info@TheBougainvilleas.com to check your date.",
+    "Contact The Bougainvilleas event venue at 12126 Westheimer Rd, Houston, TX 77077. Call 832-914-7844 or email info@thebougainvilleas.com to check your date.",
   path: "/contact",
   image: heroImages[0],
 });

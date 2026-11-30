@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+/* Tailwind v4 only applies hover styles when the device reports (hover: hover), so touchscreen
+   laptops and tablets never see hover-revealed content. Restore v3 behaviour: apply on any :hover. */
+@custom-variant hover (&:hover);
+
 @theme {
   --color-silk: #fcfaf7;
   --color-obsidian: #1a1a1a;
