@@ -172,9 +172,6 @@ export default async function VenuePage({ params }: Props) {
                       alt={`${venue.name} at The Bougainvilleas, Houston: photo ${i + 1}`}
                       className="object-cover transition-transform duration-1000 group-hover:scale-105" fill sizes="(min-width: 768px) 50vw, 100vw" />
                     <div className="absolute inset-0 bg-obsidian/0 group-hover:bg-obsidian/15 transition-colors duration-500" />
-                    <div className="absolute bottom-6 left-6 opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-2 group-hover:translate-y-0">
-                      <span className="text-[10px] font-body uppercase tracking-luxe text-silk">View Details</span>
-                    </div>
                   </div>
                 </Reveal>
               ))}

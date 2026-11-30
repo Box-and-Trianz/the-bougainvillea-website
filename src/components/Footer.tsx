@@ -3,12 +3,15 @@ import { Calendar, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 import { allPages, site, socialIcons, venues } from "@/lib/data";
 import Eyebrow from "./Eyebrow";
+import HideOnPaths from "./HideOnPaths";
 import InquiryForm from "./InquiryForm";
 import Reveal from "./Reveal";
 
 export default function Footer() {
   return (
     <footer className="relative bg-obsidian text-silk overflow-hidden">
+      {/* The tour-request closer is redundant on the Schedule a Tour page itself. */}
+      <HideOnPaths paths={["/schedule-a-tour"]}>
       <section className="relative silk-weave">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10 py-24 lg:py-32 grid lg:grid-cols-2 gap-16 items-center">
           <Reveal>
@@ -51,6 +54,7 @@ export default function Footer() {
           </Reveal>
         </div>
       </section>
+      </HideOnPaths>
 
       <div className="border-t border-silk/10">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10 py-16 grid md:grid-cols-4 gap-10">

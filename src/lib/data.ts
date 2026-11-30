@@ -8,7 +8,7 @@ export const site = {
   "name": "The Bougainvilleas",
   "tagline": "West Houston's Premier Event Venue",
   "phone": "832-914-7844",
-  "email": "info@TheBougainvilleas.com",
+  "email": "info@thebougainvilleas.com",
   "address": "12126 Westheimer Rd",
   "city": "Houston, TX 77077",
   "social": {

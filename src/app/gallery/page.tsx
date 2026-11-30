@@ -7,7 +7,7 @@ import { useState } from "react";
 import Eyebrow from "@/components/Eyebrow";
 import LuxButton from "@/components/LuxButton";
 import Reveal from "@/components/Reveal";
-import { heroImages, venues } from "@/lib/data";
+import { venues } from "@/lib/data";
 
 export default function GalleryPage() {
   const [view, setView] = useState<"seated" | "theater">("seated");
@@ -21,7 +21,7 @@ export default function GalleryPage() {
     <>
       <section className="relative h-[55vh] min-h-[420px] flex items-center justify-center overflow-hidden">
         <Image
-          src={heroImages[2]}
+          src="/images/venues/the-chapel/more/more-03.jpg"
           alt="Event spaces at The Bougainvilleas venue in West Houston"
           className="object-cover" fill sizes="100vw" priority quality={85} />
         <div className="absolute inset-0 bg-obsidian/50" />
@@ -69,22 +69,22 @@ export default function GalleryPage() {
                       src={v.image}
                       alt={v.name}
                       className="object-cover transition-transform duration-1000 group-hover:scale-105" fill sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw" />
-                    <div className="absolute inset-0 bg-obsidian/10 group-hover:bg-obsidian/30 transition-colors duration-500" />
-                    <div className="absolute top-6 right-6 glass px-4 py-2 rounded-full">
-                      <span className="font-display text-2xl text-obsidian">
-                        {view === "seated" ? v.capacitySeated : v.capacityTheater}
-                      </span>
-                      <span className="text-[9px] font-body uppercase tracking-wide-luxe text-obsidian/50 ml-1">
-                        {view === "seated" ? "seated" : "theater"}
-                      </span>
-                    </div>
+                    <div className="absolute inset-0 bg-gradient-to-t from-obsidian/90 via-obsidian/40 to-obsidian/15 group-hover:via-obsidian/55 transition-colors duration-500" />
                     <div className="absolute bottom-0 left-0 right-0 p-7">
-                      <p className="text-[10px] font-body uppercase tracking-luxe text-silk/80 mb-2 flex items-center gap-2">
+                      <div className="inline-flex items-baseline gap-1.5 glass px-4 py-1.5 rounded-full mb-4">
+                        <span className="font-display text-2xl leading-none text-obsidian">
+                          {view === "seated" ? v.capacitySeated : v.capacityTheater}
+                        </span>
+                        <span className="text-[9px] font-body uppercase tracking-wide-luxe text-obsidian/70">
+                          {view === "seated" ? "seated" : "theater"}
+                        </span>
+                      </div>
+                      <p className="text-[10px] font-body uppercase tracking-luxe text-silk/90 mb-2 flex items-center gap-2">
                         <Users className="w-3 h-3 text-gold" />
                         {v.capacitySeated} seated · {v.capacityTheater} theater
                       </p>
                       <h3 className="font-display text-3xl text-silk text-shadow-luxe">{v.name}</h3>
-                      <p className="font-body text-xs text-silk/70 mt-2 line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                      <p className="font-body text-xs text-silk/85 mt-2 line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                         {v.blurb}
                       </p>
                       <span className="inline-flex items-center gap-2 mt-4 text-[10px] font-body font-semibold uppercase tracking-wide-luxe text-gold opacity-0 group-hover:opacity-100 transition-opacity">

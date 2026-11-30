@@ -40,56 +40,6 @@ export default function PackagesPage() {
         </div>
       </section>
 
-      <section id="brochure" className="silk-weave py-24 lg:py-32 scroll-mt-20">
-        <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
-          <Reveal>
-            <Eyebrow>Start Planning</Eyebrow>
-            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl text-obsidian mt-6 leading-[1.05]">
-              Download the
-              <br />
-              <span className="italic text-gold">brochure.</span>
-            </h2>
-            <p className="font-body text-base text-obsidian/60 mt-6 max-w-md leading-relaxed">
-              Share a few details and we&apos;ll send our full brochure — including package options, pricing tiers,
-              sample menus, and everything you need to begin planning. No obligation, just information.
-            </p>
-            <div className="mt-10 space-y-4">
-              {[
-                "Detailed pricing for every room",
-                "Sample menus tailored to dietary needs",
-                "Customizable add-ons & decor options",
-                "Flexible payment plan information",
-              ].map((t) => (
-                <div key={t} className="flex items-center gap-3">
-                  <div className="w-6 h-6 rounded-full bg-gold/15 flex items-center justify-center flex-shrink-0">
-                    <Check className="w-3.5 h-3.5 text-gold" />
-                  </div>
-                  <p className="font-body text-sm text-obsidian/80">{t}</p>
-                </div>
-              ))}
-            </div>
-            <div className="flex items-center gap-3 mt-10 p-5 bg-champagne/40 rounded-sm">
-              <FileText className="w-8 h-8 text-gold flex-shrink-0" />
-              <div>
-                <p className="font-display text-xl text-obsidian">Full Event Brochure</p>
-                <p className="text-[11px] font-body uppercase tracking-wide-luxe text-obsidian/50">
-                  PDF · Delivered to your inbox
-                </p>
-              </div>
-            </div>
-          </Reveal>
-          <Reveal delay={0.15}>
-            <div className="bg-silk border border-champagne/50 p-6 sm:p-8 lg:p-10 shadow-xl rounded-sm">
-              <div className="flex items-center gap-3 mb-6">
-                <Sparkles className="w-5 h-5 text-gold" />
-                <p className="font-display text-2xl text-obsidian">Request Your Brochure</p>
-              </div>
-              <InquiryForm formKey="brochure" />
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
       <section className="py-24 lg:py-32 bg-obsidian text-silk">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">
           <Reveal className="text-center mb-16">
@@ -141,6 +91,56 @@ export default function PackagesPage() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section id="brochure" className="silk-weave py-24 lg:py-32 scroll-mt-20">
+        <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid lg:grid-cols-2 gap-16 items-center">
+          <Reveal>
+            <Eyebrow>Start Planning</Eyebrow>
+            <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl text-obsidian mt-6 leading-[1.05]">
+              Download the
+              <br />
+              <span className="italic text-gold">brochure.</span>
+            </h2>
+            <p className="font-body text-base text-obsidian/60 mt-6 max-w-md leading-relaxed">
+              Share a few details and we&apos;ll send our full brochure — including package options, pricing tiers,
+              sample menus, and everything you need to begin planning. No obligation, just information.
+            </p>
+            <div className="mt-10 space-y-4">
+              {[
+                "Detailed pricing for every room",
+                "Sample menus tailored to dietary needs",
+                "Customizable add-ons & decor options",
+                "Flexible payment plan information",
+              ].map((t) => (
+                <div key={t} className="flex items-center gap-3">
+                  <div className="w-6 h-6 rounded-full bg-gold/15 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-3.5 h-3.5 text-gold" />
+                  </div>
+                  <p className="font-body text-sm text-obsidian/80">{t}</p>
+                </div>
+              ))}
+            </div>
+            <div className="flex items-center gap-3 mt-10 p-5 bg-champagne/40 rounded-sm">
+              <FileText className="w-8 h-8 text-gold flex-shrink-0" />
+              <div>
+                <p className="font-display text-xl text-obsidian">Full Event Brochure</p>
+                <p className="text-[11px] font-body uppercase tracking-wide-luxe text-obsidian/50">
+                  PDF · Delivered to your inbox
+                </p>
+              </div>
+            </div>
+          </Reveal>
+          <Reveal delay={0.15}>
+            <div className="bg-silk border border-champagne/50 p-6 sm:p-8 lg:p-10 shadow-xl rounded-sm">
+              <div className="flex items-center gap-3 mb-6">
+                <Sparkles className="w-5 h-5 text-gold" />
+                <p className="font-display text-2xl text-obsidian">Request Your Brochure</p>
+              </div>
+              <InquiryForm formKey="brochure" />
+            </div>
+          </Reveal>
         </div>
       </section>
 

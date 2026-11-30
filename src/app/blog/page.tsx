@@ -7,14 +7,14 @@ import Eyebrow from "@/components/Eyebrow";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import { getPosts } from "@/lib/wix/blog";
-import { storyImage } from "@/lib/data";
+const journalBanner = "/images/venues/the-chapel/more/more-01.jpg";
 
 export const metadata: Metadata = pageMeta({
   title: "Wedding & Event Planning Blog",
   description:
     "Wedding ideas, corporate event tips, catering inspiration and Houston venue guides from the planning team at The Bougainvilleas in West Houston.",
   path: "/blog",
-  image: storyImage,
+  image: journalBanner,
 });
 
 // Refreshes from Wix Blog in the background at most once an hour (or instantly via /api/revalidate).
@@ -26,7 +26,7 @@ export default async function BlogPage() {
   const [featured, ...rest] = await getPosts();
   return (
     <>
-      <PageHero image={storyImage} alt="Event planning at The Bougainvilleas in Houston" eyebrow="Ideas · Inspiration · Advice" title="The Journal" />
+      <PageHero image={journalBanner} alt="Reception tables set with florals at The Bougainvilleas in Houston" eyebrow="Ideas · Inspiration · Advice" title="The Journal" />
 
       <section className="silk-weave py-24 lg:py-32">
         <div className="mx-auto max-w-[1400px] px-6 lg:px-10">

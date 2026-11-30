@@ -1,5 +1,4 @@
 import JsonLd from "@/components/JsonLd";
-import { heroImages } from "@/lib/data";
 import { breadcrumbJsonLd, pageMeta } from "@/lib/seo";
 
 // The gallery page is a client component, so its metadata lives here.
@@ -8,7 +7,7 @@ export const metadata = pageMeta({
   description:
     "Compare our West Houston event spaces: the Grand Ballroom (300 seated), Chapel (90), Wine Room (32), Wedding Suite, or the full venue for up to 350 guests.",
   path: "/gallery",
-  image: heroImages[2],
+  image: "/images/venues/the-chapel/more/more-03.jpg",
 });
 
 export default function GalleryLayout({ children }: { children: React.ReactNode }) {

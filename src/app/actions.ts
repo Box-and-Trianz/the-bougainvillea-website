@@ -23,7 +23,7 @@ function rateLimited(ip: string) {
   return recent.length > LIMIT;
 }
 
-const FALLBACK = "Please call us at 832-914-7844 or email info@TheBougainvilleas.com and we'll take care of you right away.";
+const FALLBACK = "Please call us at 832-914-7844 or email info@thebougainvilleas.com and we'll take care of you right away.";
 
 export async function submitForm(key: FormKey, _prev: FormState, formData: FormData): Promise<FormState> {
   const def = formDefs[key];
