@@ -215,7 +215,7 @@ export default function HomePage() {
                   <Quote className="w-8 h-8 text-gold/40 mb-4" />
                   <p className="font-body text-sm text-obsidian/70 leading-relaxed flex-1 italic">&quot;{t.quote}&quot;</p>
                   <div className="flex items-center gap-3 mt-6 pt-6 border-t border-champagne/50">
-                    <Image src={t.avatar} alt={t.name} width={44} height={44} className="w-11 h-11 rounded-full object-cover" />
+                    {t.avatar && <Image src={t.avatar} alt={t.name} width={44} height={44} className="w-11 h-11 rounded-full object-cover" />}
                     <div>
                       <p className="font-display text-lg text-obsidian">{t.name}</p>
                       <p className="text-[10px] font-body uppercase tracking-wide-luxe text-gold">{t.event}</p>

@@ -344,20 +344,17 @@ export const testimonials = [
   {
     "name": "Natasha & Camron",
     "event": "Wedding — 2019",
-    "quote": "I had my wedding reception here and it was awesome! The Bougainvilleas staff was super helpful, they explain everything that comes with their awesome packages! Rasha was and is very very helpful, she knows what she is doing! The food sooo good. Everything was beautiful and simple just how I wanted it!",
-    "avatar": "/images/testimonials/vicki-g.jpg"
+    "quote": "I had my wedding reception here and it was awesome! The Bougainvilleas staff was super helpful, they explain everything that comes with their awesome packages! Rasha was and is very very helpful, she knows what she is doing! The food sooo good. Everything was beautiful and simple just how I wanted it!"
   },
   {
     "name": "Trey L.",
     "event": "Holiday Party — 2019",
-    "quote": "Company christmas party was held there. The venue was spacious and elegant, food was good, but the real 5-star kicker was the staff — they were polite, alert, and attentive. Sometimes they would just appear with something you wanted before you even had to ask.",
-    "avatar": "/images/testimonials/ginger-n.jpg"
+    "quote": "Company christmas party was held there. The venue was spacious and elegant, food was good, but the real 5-star kicker was the staff — they were polite, alert, and attentive. Sometimes they would just appear with something you wanted before you even had to ask."
   },
   {
     "name": "Laura & Jahan",
     "event": "Wedding — 2018",
-    "quote": "We had 7 months to plan our wedding and we live over an hour away. As soon as we met Rasha, we instantly liked her. The Bougainvilleas gave us the most for our money and having Rasha with us every step of the way was a huge advantage. She made not only my wedding day, but everything leading up to it a stress-free, wonderful experience.",
-    "avatar": "/images/testimonials/aubri-n.jpg"
+    "quote": "We had 7 months to plan our wedding and we live over an hour away. As soon as we met Rasha, we instantly liked her. The Bougainvilleas gave us the most for our money and having Rasha with us every step of the way was a huge advantage. She made not only my wedding day, but everything leading up to it a stress-free, wonderful experience."
   }
 ];
 
