@@ -9,9 +9,9 @@ import Reveal from "@/components/Reveal";
 import { culture, designQuotes, team } from "@/content/pages";
 
 export const metadata: Metadata = pageMeta({
-  title: "Our Family: Owners, Chef & Planning Team",
+  title: "Our Family: Chef & Planning Team",
   description:
-    "Meet the family behind The Bougainvilleas in West Houston: owner Badra Andrews, Chef Javier Solis and the planning team behind every celebration since 2013.",
+    "Meet the family behind The Bougainvilleas in West Houston: Chef Javier Solis and the planning team behind every celebration since 2013.",
   path: "/our-family",
   image: "/images/our-family/front-entrance.jpg",
 });
@@ -53,7 +53,7 @@ export default function OurFamilyPage() {
       </section>
 
       {/* Team */}
-      {team.map((m, i) => (
+      {team.filter((m) => !m.hidden).map((m, i) => (
         <section key={m.name} className={i % 2 === 0 ? "py-24 lg:py-32 bg-champagne/40" : "py-24 lg:py-32"}>
           <div className="mx-auto max-w-[1400px] px-6 lg:px-10 grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
             <Reveal className={`lg:col-span-5 ${i % 2 === 1 ? "lg:order-2" : ""}`}>

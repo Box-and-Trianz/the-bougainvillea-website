@@ -18,7 +18,7 @@ npm run start    # serve the production build (fastest)
 | Route | Page |
 | --- | --- |
 | `/` | Home |
-| `/our-family` | Culture, Badra Andrews (owner), Chef Javier Solis, design |
+| `/our-family` | Culture, Chef Javier Solis, design |
 | `/gallery` | Pick Your Room (seated / theater toggle) |
 | `/the-grand-ballroom`, `/the-chapel`, `/the-wine-room`, `/the-bougainvilleas`, `/the-wedding-suite` | Room pages |
 | `/packages` | Brochure request + Silver, Diamond, Corporate, Galas, Holiday, Birthdays, Quinceañera packages |

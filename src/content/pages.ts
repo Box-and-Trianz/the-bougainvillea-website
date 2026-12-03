@@ -165,10 +165,11 @@ export const culture = {
   values: ["Gratitude", "Compassion", "Sincerity", "Family", "Education", "Creativity"],
 };
 
-export type TeamMember = { name: string; role: string; eyebrow: string; title: string; image: string; bio: string[]; quote: { text: string; author: string } };
+export type TeamMember = { name: string; role: string; eyebrow: string; title: string; image: string; bio: string[]; quote: { text: string; author: string }; hidden?: boolean };
 
 export const team: TeamMember[] = [
   {
+    hidden: true, // previous owner
     name: "Badra Andrews",
     role: "CEO & Owner",
     eyebrow: "Making Dreams Come True",

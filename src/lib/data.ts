@@ -213,7 +213,7 @@ export const heroImages = [
   "/images/hero/hero-5.jpg"
 ];
 
-export const storyImage = "/images/about/our-story.jpg";
+export const storyImage = "/images/venues/the-chapel/gallery-2.jpg";
 
 export const partners = [
   {
