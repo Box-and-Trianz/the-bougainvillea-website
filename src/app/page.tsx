@@ -59,12 +59,11 @@ export default function HomePage() {
             <div className="space-y-5 mt-8 font-body text-base text-obsidian/70 leading-[1.7]">
               <p>
                 Life is a canvas of opportunities, and sometimes it grants us a chance to rewrite stories. When faced
-                with a tearful bride on what should have been her happiest day, Badra Andrews recognized the potential
-                for transformation. In 2013, she emerged from early retirement to reclaim the property she had entrusted
-                to others.
+                with a tearful bride on what should have been her happiest day, we recognized the potential for
+                transformation. In 2013, the property was reclaimed and given a new beginning.
               </p>
               <p>
-                With unwavering determination, Badra metamorphosed a neglected wedding hall into an exquisite
+                With unwavering determination, we transformed a neglected wedding hall into an exquisite
                 masterpiece — now renowned as West Houston&apos;s premier event venue. The once-desolate space blossomed
                 into a haven of elegance and charm.
               </p>

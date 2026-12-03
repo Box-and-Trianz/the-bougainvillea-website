@@ -18,7 +18,9 @@ export const metadata: Metadata = pageMeta({
 });
 
 const stars = [0, 1, 2, 3, 4];
-const reviews: Review[] = [...testimonials, ...moreTestimonials];
+// Reviews that name the previous owner are hidden.
+const allReviews: Review[] = [...testimonials, ...moreTestimonials];
+const reviews = allReviews.filter((r) => !r.quote.includes("Badra"));
 const initials = (name: string) =>
   name
     .replace(/[^A-Za-z& ]/g, "")
