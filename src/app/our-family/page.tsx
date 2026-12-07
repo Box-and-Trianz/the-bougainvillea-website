@@ -124,11 +124,11 @@ export default function OurFamilyPage() {
           <Reveal delay={0.15}>
             <div className="relative overflow-hidden arch-mask h-[460px] sm:h-[560px] max-w-md mx-auto lg:max-w-none">
               <Image
-                src="/images/our-family/design.jpg"
-                alt="Event decor and linens at The Bougainvilleas"
+                src="/images/corporate/events/events-01.jpg"
+                alt="Long table dressed with linens, candles and tall floral centerpieces at The Bougainvilleas"
                 fill
                 sizes="(min-width: 1024px) 45vw, 100vw"
-                className="object-cover"
+                className="object-cover object-[30%_center]"
               />
             </div>
           </Reveal>
